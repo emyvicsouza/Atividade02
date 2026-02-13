@@ -1,0 +1,66 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --off-white: #f5f3f7;
+  --roxo: #6a0dad;
+  --roxo-claro: #8e44ec;
+  --cinza-escuro: #333333;
+
+  background-color: var(--off-white);
+  color: var(--cinza-escuro);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 🔥 Apenas uma caixa */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 500px;
+}
+
+/* Títulos alinhados */
+h2 {
+  color: var(--roxo);
+  margin-bottom: 15px;
+}
+
+/* Texto alinhado */
+p {
+  margin: 5px 0 15px 0;
+  font-size: 1.1rem;
+}
+
+/* Botões */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 10px 18px;
+  font-size: 1rem;
+  background-color: var(--roxo);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 10px;
+}
+
+button:hover {
+  background-color: var(--roxo-claro);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: #ddd;
+  margin: 25px 0;
+}
